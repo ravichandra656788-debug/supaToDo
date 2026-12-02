@@ -1,11 +1,9 @@
-<div align="center">
+# SupaTasks Workspace
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive task and priority planner backed by an Express security proxy and Supabase PostgREST.
 
-  <h1>Built with AI Studio</h2>
+## Security & Secret Rotation Notice
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- **Environment Variables**: All database connection URLs and API keys (`SUPABASE_URL`, `SUPABASE_ANON_KEY`) are loaded exclusively on the server via `process.env` (`.env` / AI Studio Secrets panel) and are never exposed to the browser bundle.
+- **Credential Rotation Reminder**: If any Supabase key or token was previously committed to version control history, rotate the key immediately in your **Supabase Dashboard → Project Settings → API** and update `SUPABASE_ANON_KEY` in your environment secrets.
+- **Row Level Security (RLS)**: Ensure RLS is enabled on `public.todos` in your Supabase project so table access remains restricted to authorized policies.

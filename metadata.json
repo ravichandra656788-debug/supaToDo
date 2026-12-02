@@ -1,0 +1,6 @@
+{
+  "name": "SupaTasks CRUD Workspace",
+  "description": "Responsive Supabase Todo CRUD Web Application using the Supabase PostgREST API with inline editing, real-time filtering, SQL schema generator, and standalone single-file HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
